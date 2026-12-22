@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="62" viewBox="0 0 1000 62" font-family="ui-monospace,DejaVu Sans Mono,monospace">
+<style>@keyframes build{0%,4%{opacity:.06}18%,90%{opacity:1}100%{opacity:.06}}
+@media (prefers-reduced-motion:no-preference){.pop{animation:build 10s infinite backwards}}</style>
+<rect x="1" y="1" width="998" height="60" rx="17" fill="#fffafa" stroke="#e7d7d7" stroke-width="2"/>
+<rect x="28" y="25" width="12" height="12" rx="2" fill="#c91e23"/><text x="51" y="38" font-weight="700" font-size="22" fill="#261416" text-anchor="start">projects</text><text x="176" y="37" font-weight="400" font-size="16" fill="#72595a" text-anchor="start">~/selected</text></svg>

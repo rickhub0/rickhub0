@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="182" viewBox="0 0 490 182" font-family="ui-monospace,DejaVu Sans Mono,monospace">
+<style>@keyframes build{0%,4%{opacity:.06}18%,90%{opacity:1}100%{opacity:.06}}
+@media (prefers-reduced-motion:no-preference){.pop{animation:build 10s infinite backwards}}</style>
+<rect x="1" y="1" width="488" height="180" rx="17" fill="#090809" stroke="#292326" stroke-width="2"/>
+<rect x="24" y="26" width="13" height="13" rx="2" fill="#ff443b" class="pop" style="animation-delay:0.00s"/><text x="51" y="41" font-weight="700" font-size="23" fill="#ff443b" text-anchor="start">Benglishify</text><text x="466" y="41" font-weight="400" font-size="23" fill="#bcaeb2" text-anchor="end">↗</text><text x="24" y="83" font-weight="400" font-size="19" fill="#fff5f5" text-anchor="start">Speak or type in Benglish. Get a</text><text x="24" y="110" font-weight="400" font-size="19" fill="#fff5f5" text-anchor="start">natural English translation.</text><text x="24" y="154" font-weight="400" font-size="17" fill="#bcaeb2" text-anchor="start">TypeScript   React   Web Speech API</text></svg>
