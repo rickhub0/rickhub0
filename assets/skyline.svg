@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
+<title>Surajit Das • Full-stack developer in India</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".5"><stop stop-color="#08151d"/><stop offset=".52" stop-color="#0d2230"/><stop offset="1" stop-color="#235967"/></linearGradient>
+<pattern id="windows" width="12" height="18" patternUnits="userSpaceOnUse"><rect width="12" height="18" fill="#102837"/><path d="M3 6h4" stroke="#488887" stroke-width="3"/></pattern>
+<clipPath id="frame"><rect width="1000" height="280" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="280" fill="url(#sky)"/>
+<circle cx="786" cy="132" r="108" fill="#88ffd3" opacity=".08"/>
+<circle cx="786" cy="132" r="86" fill="#99ffdb"/>
+<path stroke="#9affdf" stroke-width="3" d="M605 55h3m-55 53h3m374-52h3m-38 54h3m-209-78h3m-47 68h3"/>
+<rect x="490" y="223" width="36" height="42" fill="url(#windows)"/>
+<rect x="528" y="201" width="36" height="64" fill="url(#windows)"/>
+<rect x="566" y="216" width="36" height="49" fill="url(#windows)"/>
+<rect x="604" y="176" width="36" height="89" fill="url(#windows)"/>
+<rect x="642" y="153" width="36" height="112" fill="url(#windows)"/>
+<rect x="680" y="193" width="36" height="72" fill="url(#windows)"/>
+<rect x="718" y="130" width="36" height="135" fill="url(#windows)"/>
+<rect x="756" y="169" width="36" height="96" fill="url(#windows)"/>
+<rect x="794" y="200" width="36" height="65" fill="url(#windows)"/>
+<rect x="832" y="183" width="36" height="82" fill="url(#windows)"/>
+<rect x="870" y="150" width="36" height="115" fill="url(#windows)"/>
+<rect x="908" y="210" width="36" height="55" fill="url(#windows)"/>
+<rect x="946" y="187" width="36" height="78" fill="url(#windows)"/>
+<rect x="984" y="170" width="36" height="95" fill="url(#windows)"/>
+<path fill="#07151e" d="M0 264H450v-10h88v-47h58v26h46v-66h30v-21h6v21h18v58h38v-36h61v54h45v-84h34v-38h4v38h15v51h34v-26h73v96H0Z"/>
+<path stroke="#ffcb86" stroke-width="5" stroke-dasharray="6 7 6 20" d="M650 182h40m-40 14h28m65 8h42m64-32h40m-40 14h28m-328 37h35m352-21h54"/>
+<g font-family="monospace" fill="#88ffd3" font-size="22"><text x="54" y="71">&gt;_ @rickhub0</text>
+<text x="50" y="154" font-family="Arial,sans-serif" font-size="72" font-weight="bold" fill="#f2fffc">Surajit Das</text>
+<text x="54" y="210" fill="#bbd4da">Full-stack developer · India</text></g>
+</g></svg>
