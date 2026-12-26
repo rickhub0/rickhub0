@@ -1,20 +1,41 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg"><img width="100%" src="./assets/intro-dark.svg" alt="Surajit Das (@rickhub0) · Full-stack developer in India building AI tools and browser extensions"></picture>
+# Hi, I'm Surajit Das 👋
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg"><img width="100%" src="./assets/about-dark.svg" alt="Project history from joining GitHub in 2023 to building Benglishify, ReelSaver Pro, Clickors VPN and Element Hider in 2026"></picture>
+**Shopify product catalog specialist · Bulk CSV workflows · E-commerce automation**
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img width="100%" src="./assets/stack-dark.svg" alt="JavaScript, TypeScript, React, Node.js, Python, Rust, Git and VS Code"></picture>
+I help businesses keep product data consistent, accurate and ready to publish. I also build practical web tools and browser workflows, using AI-assisted development alongside hands-on testing.
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img width="100%" src="./assets/stats-dark.svg" alt="GitHub statistics and primary languages of original public repositories with a detected language"></picture>
+## What I work on
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-light.svg"><img width="100%" src="./assets/calendar-dark.svg" alt="Contribution calendar, active days and longest streak in the displayed year"></picture>
+- Shopify product listings, variants, images, tags and catalog maintenance
+- Bulk CSV preparation, imports, data cleanup and listing quality checks
+- E-commerce workflow automation and browser-based productivity tools
+- User-focused web projects for everyday tasks
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg"><img width="100%" src="./assets/projects-dark.svg" alt="Selected projects"></picture>
+## Selected projects
 
-<a href="https://github.com/rickhub0/Benglishify---Smart-Benglish-Translator-for-Real-Conversations"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/benglishify-light.svg"><img width="49%" src="./assets/benglishify-dark.svg" alt="Benglishify · Voice and text translation"></picture></a> <a href="https://github.com/rickhub0/reelsaver-pro"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/reelsaver-light.svg"><img width="49%" src="./assets/reelsaver-dark.svg" alt="ReelSaver Pro · Save videos offline"></picture></a>
+| Project | What it does |
+| --- | --- |
+| [BanglaSeva](https://banglaseva.app) | Independent public-information portal for West Bengal job notices, government schemes, source verification and browser-based document tools (CyberKit). |
+| [Benglishify](https://benglishify.in) · [Public repository](https://github.com/rickhub0/Benglishify---Smart-Benglish-Translator-for-Real-Conversations) | Translation tool for Bengali, Benglish and English, with a documented [Chrome extension preview](https://github.com/rickhub0/Benglishify---Smart-Benglish-Translator-for-Real-Conversations/blob/main/README_EXTENSION.md). |
 
-<a href="https://github.com/rickhub0/sBlock-Element-hider"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sblock-light.svg"><img width="49%" src="./assets/sblock-dark.svg" alt="sBlock · Hide page elements"></picture></a> <a href="https://github.com/rickhub0/Clickors-VPN"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/vpn-light.svg"><img width="49%" src="./assets/vpn-dark.svg" alt="Clickors VPN · Browser proxy controls"></picture></a>
+I lead my own projects from concept and workflow design through AI-assisted development, testing and maintenance. Private client work and private project source code remain confidential.
 
-<p align="center">
+<details>
+<summary>Development activity and tools</summary>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img width="100%" src="./assets/stack-dark.svg" alt="Development tools and languages"></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img width="100%" src="./assets/stats-dark.svg" alt="GitHub statistics"></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-light.svg"><img width="100%" src="./assets/calendar-dark.svg" alt="GitHub contribution activity"></picture>
+
+</details>
+
+## Let's connect
+
+Interested in Shopify catalog cleanup, CSV workflows or practical automation? Get in touch.
+
+<p>
   <a href="https://heysurajit.vercel.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/iamsurajit">LinkedIn</a> ·
   <a href="https://twitter.com/rickhub0">X</a> ·
