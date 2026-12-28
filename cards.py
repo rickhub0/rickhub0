@@ -133,6 +133,8 @@ def activity():
     for i,(n,title) in enumerate([(total,'contributions'),(active,'active days'),(best,'best streak (days)')]):
         body+=label(762,84+i*45,n,21,'red','start',700)+label(762,103+i*45,title,15,'muted')
     save('calendar',1000,212,body)
+    from cyber_snake import save_snake
+    save_snake(days)
     print(total,active,best,langs)
 
 if __name__=='__main__':
